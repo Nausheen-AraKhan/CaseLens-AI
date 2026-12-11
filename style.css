@@ -12,3 +12,29 @@ h2 {
 a {
     color: #8b5a2b;
 }
+header {
+    background-color: #efe3d3;
+    padding: 20px;
+    border-bottom: 3px solid #8b5a2b;
+}
+nav a {
+    margin-right: 16px;
+}
+main {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+}
+section {
+    background-color: #ffffff;
+    border: 1px solid #d9c3a8;
+    border-radius: 8px;
+    padding: 16px;
+    margin-bottom: 20px;
+}
+footer {
+    padding: 20px;
+    text-align: center;
+    font-size: 14px;
+    color: #6b4226;
+}
