@@ -38,3 +38,17 @@ footer {
     font-size: 14px;
     color: #6b4226;
 }
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 12px;
+}
+th,td {
+    border: 1px solid #d9c3a8;
+    padding: 10px;
+    text-align: left;
+}
+th {
+    background-color: #efe3d3;
+    color: #4a2c1a;
+}
