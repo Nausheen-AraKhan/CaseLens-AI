@@ -77,7 +77,7 @@ Deployment platforms and infrastructure will be finalized as the application app
 | 2 | UI/UX Design | Completed |
 | 3 | Architecture Planning | Completed |
 | 4 | Frontend Development (HTML, CSS) | In Progress |
-| 5 | Frontend Development (JavaScript | Upcoming |
+| 5 | Frontend Development (JavaScript) | Upcoming |
 | 6 | React Development | Upcoming |
 | 7 | Backend Development (Node.js & Express.js) | Upcoming |
 | 8 | Database Integration (MongoDB) | Upcoming |
