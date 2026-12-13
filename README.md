@@ -15,11 +15,22 @@ Legal cases often involve lengthy documents, complex arguments, multiple pieces 
 
 CaseLens AI aims to make this process more organized and accessible through AI-assisted analysis, helping users explore cases from a deeper perspective.
 
+## 🔍 Source-Backed Output
+
+**No source, no output.** Every section of law, constitution article and case that CaseLens suggests must come with a verifiable source.
+
+- Results quote the original text and link to it.
+- Verified source text is clearly separated from AI suggestions.
+- If no reliable source is found, CaseLens says so instead of guessing.
+- Punishment information shows the **statutory range from the law** , not a prediction of the outcome.
+
 ## ✨ Planned Features
 
 - **AI Case Summaries** – Generate concise summaries of lengthy legal documents.
 - **Case Timeline Generation** – Extract important events and arrange them chronologically.
 - **Evidence Gap Detection** – Identify potential missing information and areas requiring further investigation.
+- **Legal Provisions and Punishment Range** - For a given case, show the applicable sections of law, the statutory punishment range, and relevant constitutional articles, each linked to its source.
+- **Similar Cases Across India** - Suggest relevant judgements from courts across the country, with court, year, outcome and a link to the source judgement.
 - **Contradiction Detection** – Highlight potentially conflicting statements across documents.
 - **Similar Case Discovery** – Find relevant precedents and related legal cases.
 - **Legal Research Insights** – Generate AI-assisted research insights.
@@ -65,14 +76,15 @@ Deployment platforms and infrastructure will be finalized as the application app
 | 1 | Product Planning | Completed |
 | 2 | UI/UX Design | Completed |
 | 3 | Architecture Planning | Completed |
-| 4 | Frontend Development (HTML, CSS, JavaScript) | In Progress |
-| 5 | React Development | Upcoming |
-| 6 | Backend Development (Node.js & Express.js) | Upcoming |
-| 7 | Database Integration (MongoDB) | Upcoming |
-| 8 | Authentication & Case Management | Upcoming |
-| 9 | Gemini AI Integration | Upcoming |
-| 10 | Advanced AI Features (RAG & Semantic Search) | Upcoming |
-| 11 | Testing & Deployment | Upcoming |
+| 4 | Frontend Development (HTML, CSS) | In Progress |
+| 5 | Frontend Development (JavaScript | Upcoming |
+| 6 | React Development | Upcoming |
+| 7 | Backend Development (Node.js & Express.js) | Upcoming |
+| 8 | Database Integration (MongoDB) | Upcoming |
+| 9 | Authentication & Case Management | Upcoming |
+| 10 | Gemini AI Integration | Upcoming |
+| 11 | Advanced AI Features (RAG & Semantic Search) | Upcoming |
+| 12 | Testing & Deployment | Upcoming |
 
 ## 🎯 Project Goal
 
