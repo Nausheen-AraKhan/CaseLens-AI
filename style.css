@@ -52,3 +52,14 @@ th {
     background-color: #efe3d3;
     color: #4a2c1a;
 }
+.skip-link {
+    position: absolute;
+    left: -9999px;
+}
+.skip-link:focus {
+    left: 10px;
+    top: 10px;
+    background-color: #4a2c1a;
+    color: #ffffff;
+    padding: 8px 12px;
+}
