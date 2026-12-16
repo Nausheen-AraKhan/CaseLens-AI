@@ -1,43 +1,53 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
+  <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sign In - CaseLens AI</title>
+    <title>Sign Up - CaseLens AI</title>
     <link rel="stylesheet" href="style.css">
-</head>
-<body>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
     <header>
-        <nav>
-           <a href="index.html">Back To Home</a>
-           <a href="about.html">About</a>
-           <a href="dashboard.html">Dashboard</a>
-           <a href="login.html" aria-current="page">Sign In</a>
-        </nav>
+      <nav aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="login.html">Sign In</a>
+        <a href="signup.html" aria-current="page">Sign Up</a>
+      </nav>
     </header>
-    <main>
-        <h1>Sign In</h1>
-        <p>Sign in to continue to CaseLens AI</p>
-        <form action="#" method="post">
-            <div>
-                <label for="email">Email Address</label><br>
-                <input type="email" id="email" name="email" placeholder="you@example.com" required>
-            </div>
-            <div>
-                <label for="password">Password</label><br>
-                <input type="password" id="password" name="password" placeholder="Enter your password" required>
-            </div>
-            <div>
-                <input type="checkbox" id="remember" name="remember" required>
-                <label for="remember">Remember me</label>
-            </div>
-            <button type="submit">Sign In</button>
-        </form>
-        <p><a href="#">Forgot Password?</a></p>
-        <p>Don't have an account? <a href="#">Sign Up</a></p>
+    <main id="main-content">
+      <h1>Create your account</h1>
+      <p>Create an account to access CaseLens AI.</p>
+      <form action="#" method="post">
+        <div>
+          <label for="fullname">Full Name</label><br>
+          <input type="text" id="fullname" name="fullname" placeholder="Your name" autocomplete="name" required>
+        </div>
+        <div>
+          <label for="email">Email Address</label><br>
+          <input type="email" id="email" name="email" placeholder="you@example.com" autocomplete="email" required>
+        </div>
+        <div>
+          <label for="password">Password</label><br>
+          <input type="password" id="password" name="password" placeholder="At least 8 characters" minlength="8" autocomplete="new-password" required>
+        </div>
+        <div>
+          <label for="confirm-password">Confirm Password</label><br>
+          <input type="password" id="confirm-password" name="confirmPassword" placeholder="Re-enter your password" minlength="8" autocomplete="new-password" required>
+        </div>
+        <div>
+          <input type="checkbox" id="agree" name="agree" required>
+          <label for="agree">I understand CaseLens AI is not legal advice</label>
+        </div>
+        <button type="submit">Create account</button>
+      </form>
+      <p>Already have an account? <a href="login.html">Sign in</a></p>
+      <p><strong>Privacy note:</strong> Documents you upload may be confidential.</p>
     </main>
     <footer>
-        <p><em>CaseLens AI assists legal research. It is not a substitute for professional legal advice.</em></p>
+      <p><em>CaseLens AI assists legal research. It is not a substitute for professional legal advice.</em></p>
     </footer>
-</body>
+  </body>
 </html>
