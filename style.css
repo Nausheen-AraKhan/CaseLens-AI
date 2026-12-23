@@ -16,9 +16,20 @@ header {
     background-color: #efe3d3;
     padding: 20px;
     border-bottom: 3px solid #8b5a2b;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
 }
 nav a {
-    margin-right: 16px;
+    font-size: 18px;
+    font-weight: 400;
 }
 main {
     max-width: 800px;
@@ -62,4 +73,31 @@ th {
     background-color: #4a2c1a;
     color: #ffffff;
     padding: 8px 12px;
+}
+.logo img {
+    display: block;
+    width: 240px;
+    mix-blend-mode: multiply;
+    filter: contrast(1.4);
+}
+.dashboard-layout {
+    display: flex;
+    align-items: flex-start;
+    gap: 24px;
+    padding: 24px;
+}
+aside {
+    width: 220px;
+    background-color: #efe3d3;
+    border: 1px solid #d9c3a8;
+    border-radius: 8px;
+    padding: 20px;
+}
+aside nav {
+    flex-direction: column;
+    gap: 14px;
+}
+.dashboard-layout main {
+    flex: 1;
+    margin: 0;
 }
